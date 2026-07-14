@@ -1,11 +1,11 @@
 # Maintainer: Eduardo Charquero <eduardo.charquero@gmail.com>
 
-pkgname=voidbr-theme-dracula
+pkgname=voidbr-dracula-theme
 pkgdesc="Pacote de tema Dracula para VoidBR"
 pkgver=$(date +%Y%m%d)
 pkgrel=$(date +%H%M)
 provides=()
-replaces=(voidbr-xfce-theme-dracula)
+replaces=(voidbr-xfce-theme-dracula voidbr-theme-dracula)
 arch=('any')
 license=('MIT')
 #url="ssh://git@github.com/voidlinuxbr/${pkgname}"

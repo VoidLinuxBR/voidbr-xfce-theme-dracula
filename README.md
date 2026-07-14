@@ -1,4 +1,4 @@
-# voidbr-theme-dracula
+# voidbr-dracula-theme
 
 Pacote de tema Dracula para VoidBR
 
